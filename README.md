@@ -1,7 +1,7 @@
 # 화성 궤도를 LSM으로 되찾고 수치적분으로 예측하기
 
 소프트웨어랩(EE370) Term Project · 2021104208 김경훈
-GitHub: `https://github.com/<계정>/<저장소>` (제출 전에 실제 주소로 바꿀 것)
+GitHub: https://github.com/kkh1233/mars-closest-approach
 
 NASA JPL의 실제 화성 위치 데이터에 **4강 최소제곱법(LSM)** 으로 궤도를 맞추고, **3강 수치적분**으로 태양계를 시뮬레이션한다. 이 엔진으로 두 가지 프로그램을 만들었다.
 
