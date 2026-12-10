@@ -1,0 +1,14 @@
+# build outputs
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+# IDE / personal settings
+.vs/
+.vscode/
+*.user
+__pycache__/
+# large media are submitted in the zip, not in git
+video/*.mp4
