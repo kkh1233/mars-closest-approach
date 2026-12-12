@@ -111,8 +111,9 @@ tests/          test_core.cpp (정답이 알려진 문제로 검증)
 scripts/        simulator.py (인터랙티브 시뮬레이터), fetch_horizons.py (데이터 받기),
                 plot_results.py (그래프), make_demo.py · make_planner_demo.py (GIF)
 data/           JPL Horizons CSV, raw/ 원본 응답, planets_factsheet.csv, mars_launches.csv
-results/        그래프 png, demo_orbits.gif, demo_planner.gif, simulator_example.png, summary.md, csv/ 원자료
+results/        실행 화면 캡처 run_planner·run_simulator·run_tests.png, 그래프 png, demo_orbits.gif, demo_planner.gif, simulator_example.png, summary.md, csv/ 원자료
 slides/         발표자료.pdf (15장), 발표자료.pptx (편집용)
+video/          발표영상.mp4 (5분 16초), script.txt (발표 대본)
 etc/            design_notes (코드 설명), ai_log (AI 활용 기록), TP계획서 docx (편집용)
 ```
 
