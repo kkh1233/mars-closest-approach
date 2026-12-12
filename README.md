@@ -91,7 +91,7 @@ pip install -r requirements.txt
 .\run_all.ps1 -EigenDir "C:\path\to\eigen"      # Eigen\Dense 가 들어 있는 폴더
 ```
 
-`run_all.ps1`이 하는 일: CMake 빌드(Release) → 테스트 25개 → Q1~Q4와 예측기 실행 → 그래프 10장, 데모 GIF 2개, 시뮬레이터 화면 캡처 생성. 인터넷은 필요 없다(`data/`에 데이터 포함). 빈 `build` 폴더에서 시작해 약 3분 걸린다(측정: 181초).
+`run_all.ps1`이 하는 일: CMake 빌드(Release) → 테스트 23개 → Q1~Q4와 예측기 실행 → 그래프 10장, 데모 GIF 2개, 시뮬레이터 화면 캡처 생성. 인터넷은 필요 없다(`data/`에 데이터 포함). 빈 `build` 폴더에서 시작해 약 3분 걸린다(측정: 181초).
 계산 시간(Q3 `time_s`)은 PC와 실행마다 조금씩 달라지지만, 오차와 SNR 숫자는 매번 같다.
 
 데이터를 처음부터 다시 받고 싶으면 `.\run_all.ps1 -EigenDir "..." -Fetch` (JPL Horizons 접속 필요).
@@ -121,7 +121,7 @@ etc/            design_notes (코드 설명), ai_log (AI 활용 기록), TP계�
 - **도구:** Claude (Anthropic, Claude Code)
 - **용도:** 계획 비교, 데이터 다운로드 스크립트, 적분기·LSM·실험 코드 초안, 그래프 코드, 문서 초안
 - **검증 방법:**
-  - 정답이 알려진 문제 25개 테스트(`tests/test_core.cpp`)
+  - 정답이 알려진 문제 23개 테스트(`tests/test_core.cpp`)
   - 시뮬레이터 자체 검사: `run_all.ps1`이 시뮬레이터를 실행해 Q4와 같은 설정의 결과(10년 뒤 약 220 km)가 나오는지 확인
   - 모든 결과를 이론값·NASA 값과 비교 (`results/summary.md`)
   - AI 코드에서 찾은 버그 2건(데이터 열 순서, 원뿔곡선 부호 반전)을 기록하고 수정
